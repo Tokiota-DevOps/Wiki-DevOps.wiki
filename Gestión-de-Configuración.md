@@ -16,4 +16,6 @@ La **gestión de configuración** se refiere al proceso de controlar los cambios
 
 ## Implementación en GitHub 🚀
 
-- **GitHub Actions + A
+- **GitHub Actions + Ansible**: Utiliza **GitHub Actions** para ejecutar tareas de configuración con **Ansible** y gestionar configuraciones de forma automática cada vez que se hace un commit en el repositorio.
+- **Terraform en GitHub**: Para gestionar configuraciones de infraestructura, usa **Terraform** en los flujos de trabajo de GitHub Actions y almacena tus archivos de configuración en tu repositorio para tener un control de versiones.
+
