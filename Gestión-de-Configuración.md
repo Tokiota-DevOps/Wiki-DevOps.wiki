@@ -1,14 +1,19 @@
-# Gestión de Configuración
+# Gestión de Configuración 🔧
 
-La **gestión de configuración** es clave para garantizar que los entornos sean consistentes y fáciles de gestionar.
+La **gestión de configuración** se refiere al proceso de controlar los cambios en la infraestructura y las aplicaciones para mantener la coherencia a lo largo del tiempo.
 
-## Beneficios
+## Beneficios de la Gestión de Configuración ⚙️
 
-- **Consistencia en los Entornos**: Asegura que todos los entornos (desarrollo, producción, etc.) sean consistentes.
-- **Control de Versiones**: Permite hacer seguimiento y controlar los cambios en la configuración.
+- **Consistencia**: Mantiene una infraestructura coherente en todos los entornos.
+- **Facilidad de Recuperación**: Facilita la restauración de entornos a un estado conocido en caso de problemas.
+- **Reducción de Errores**: Minimiza los errores causados por configuraciones inconsistentes.
 
-## Herramientas
+## Herramientas de Gestión de Configuración 🛠️
 
-- **Chef**
-- **Puppet**
-- **SaltStack**
+- **Ansible**: Para automatizar la configuración de servidores.
+- **Chef**: Para gestionar configuraciones a gran escala.
+- **Puppet**: Para mantener la configuración de sistemas de manera coherente.
+
+## Implementación en GitHub 🚀
+
+- **GitHub Actions + A
