@@ -1,5 +1,1 @@
-[Fase 1: Planificación](https://github.com/Tokiota-DevOps/Wiki-DevOps/wiki/fase-1-planificaci%C3%B3n)
-[Fase 2: Desarrollo](https://github.com/Tokiota-DevOps/Wiki-DevOps/wiki/fase-2-desarrollo)
-[Fase 3: Integración](https://github.com/Tokiota-DevOps/Wiki-DevOps/wiki/fase-3-integraci%C3%B3n)
-[Fase 4: Despliegue](https://github.com/Tokiota-DevOps/Wiki-DevOps/wiki/fase-4-despliegue)
-[Fase 5: Monitoreo y Retroalimentación](https://github.com/Tokiota-DevOps/Wiki-DevOps/wiki/fase-5-monitoreo-y-retroalimentaci%C3%B3n)
+El modelo de ejecución DevOps utilizando **GitHub Enterprise** se basa en las siguientes fases:
