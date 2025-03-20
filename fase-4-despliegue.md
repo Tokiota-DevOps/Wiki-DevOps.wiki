@@ -1,0 +1,3 @@
+- **Descripción**: Automatización de los despliegues utilizando **GitHub Actions** y **GitHub Packages** para gestionar el ciclo completo de despliegue en producción.
+- **Herramientas**: **GitHub Actions**, **GitHub Packages**
+- **Resultado Esperado**: Despliegues automáticos con infraestructura como código (IaC), utilizando GitHub para gestionar tanto el código como las dependencias.
