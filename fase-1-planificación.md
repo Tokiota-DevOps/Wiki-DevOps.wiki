@@ -1,0 +1,3 @@
+- **Descripción**: Durante esta fase, los equipos de desarrollo y operaciones definen los requisitos y la arquitectura del proyecto utilizando **GitHub Projects** y **GitHub Issues** para la planificación y el seguimiento de tareas.
+- **Herramientas**: **GitHub Projects**, **GitHub Issues**
+- **Resultado Esperado**: Un plan de trabajo bien definido con tareas asignadas, fechas de entrega y responsables.
