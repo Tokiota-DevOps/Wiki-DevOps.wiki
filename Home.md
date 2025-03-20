@@ -17,7 +17,7 @@ Bienvenido a la Wiki de **Buenas Prácticas DevOps**. Aquí encontrarás una gu�
 # 📝 **Practice Charter: Modelo de Ejecución DevOps con GitHub Enterprise**
 
 ## Índice
-1. [Introducción](#1-introducción)
+1. [Introducción](1-introducción)
 2. [Objetivos de la Práctica DevOps con GitHub Enterprise](#2-objetivos-de-la-práctica-devops-con-github-enterprise)
 3. [Modelo de Ejecución DevOps con GitHub Enterprise](#3-modelo-de-ejecución-devops-con-github-enterprise)
    1. [Fase 1: Planificación](#fase-1-planificación)
