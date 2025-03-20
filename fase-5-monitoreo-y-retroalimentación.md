@@ -1,0 +1,3 @@
+- **Descripción**: El monitoreo del rendimiento y la seguridad se gestiona a través de **GitHub Advanced Security** y **GitHub Insights**, donde se recopilan datos sobre el rendimiento de los despliegues y las métricas de seguridad.
+- **Herramientas**: **GitHub Insights**, **GitHub Advanced Security**
+- **Resultado Esperado**: Retroalimentación continua sobre el rendimiento del código y posibles vulnerabilidades de seguridad.
