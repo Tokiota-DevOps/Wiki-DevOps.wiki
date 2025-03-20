@@ -1,0 +1,3 @@
+- **Descripción**: Integración continua mediante **GitHub Actions**, donde cada commit disparará una serie de pruebas automáticas y validaciones de código.
+- **Herramientas**: **GitHub Actions**, **GitHub Checks**
+- **Resultado Esperado**: Código validado automáticamente mediante pruebas de integración, sin errores críticos.
