@@ -1,0 +1,3 @@
+- **Descripción**: Los desarrolladores escriben código en sus repositorios de **GitHub Enterprise**, utilizando prácticas como el versionado de código y las revisiones de código mediante **pull requests**.
+- **Herramientas**: **GitHub Repositories**, **GitHub Pull Requests**, **GitHub Code Spaces**
+- **Resultado Esperado**: Código listo para integración y pruebas, siguiendo los flujos de trabajo definidos en los repositorios.
